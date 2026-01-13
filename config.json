@@ -1,0 +1,80 @@
+[
+    {
+        "path": "~/Library/Caches",
+        "description": "System Caches",
+        "contents_only": true,
+        "default_clean": true
+    },
+    {
+        "path": "~/Library/Logs",
+        "description": "System Logs",
+        "contents_only": true,
+        "default_clean": true
+    },
+    {
+        "path": "~/Library/Developer/Xcode/DerivedData",
+        "description": "Xcode DerivedData",
+        "contents_only": false,
+        "default_clean": false
+    },
+    {
+        "path": "~/Library/Developer/Xcode/Archives",
+        "description": "Xcode Archives",
+        "contents_only": false,
+        "default_clean": false
+    },
+    {
+        "path": "~/Library/Developer/CoreSimulator/Caches",
+        "description": "Simulator Caches",
+        "contents_only": false,
+        "default_clean": false
+    },
+    {
+        "path": "~/Library/Application Support/MobileSync/Backup",
+        "description": "iOS Backups",
+        "contents_only": false,
+        "default_clean": false
+    },
+    {
+        "path": "~/Library/Application Support/Spotify/PersistentCache",
+        "description": "Spotify Cache",
+        "contents_only": true,
+        "default_clean": true
+    },
+    {
+        "path": "~/Library/Application Support/Code/Cache",
+        "description": "VSCode Cache",
+        "contents_only": true,
+        "default_clean": true
+    },
+    {
+        "path": "~/Library/Application Support/Code/CachedData",
+        "description": "VSCode User Data Cache",
+        "contents_only": true,
+        "default_clean": true
+    },
+    {
+        "path": "~/Library/Application Support/Google/Chrome/Default/Code Cache",
+        "description": "Chrome Code Cache",
+        "contents_only": true,
+        "default_clean": true
+    },
+    {
+        "path": "/private/var/tmp",
+        "description": "Temporary Files",
+        "contents_only": true,
+        "default_clean": false
+    },
+    {
+        "path": "~/Library/Application Support/CrashReporter",
+        "description": "Crash Reports",
+        "contents_only": true,
+        "default_clean": false
+    },
+    {
+        "path": "/private/var/log",
+        "description": "System Logs (private)",
+        "contents_only": true,
+        "default_clean": false
+    }
+]
